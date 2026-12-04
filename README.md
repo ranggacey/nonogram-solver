@@ -1,8 +1,8 @@
 # Nonogram Solver — make.fun bounty
 
 Entry buat bounty **"Build the best nonogram solver, 2 December 2026"** ($150).
-Repo: `bot/main.ts` — satu file, JavaScript murni di dalam `.ts`, jalan di Node 22
-(`node /bot/main.ts`). Tanpa dependensi, tanpa network, deterministik.
+Repo: `main.ts` di root — satu file, JavaScript murni di dalam `.ts`, jalan di Node 22
+(grader menjalankan `node /bot/main.ts`). Tanpa dependensi, tanpa network, deterministik.
 
 ## Cara kerja
 
